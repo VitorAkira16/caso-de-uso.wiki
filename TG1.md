@@ -38,7 +38,7 @@ Manter dados seguros | Autenticar-se no sistema
 
 **Autenticar-se no Sistema:** Este caso de uso permite que o usuário realize a autenticação no sistema por meio de credenciais válidas, garantindo que apenas usuários autorizados tenham acesso.
 
-# caso de uso mais crítico do sistema
+# Caso de uso mais crítico do sistema
 O caso de uso mais crítico do sistema de controle de gastos pessoais é Registrar Despesa, já que ele é o pilar central para o funcionamento financeiro dentro da aplicação. Por meio dele, o usuário informa os dados de um gasto realizado, como valor, data, categoria e descrição, fazendo com que o sistema registre a despesa e recalcule automaticamente os valores financeiros. Com todas essas informações, o usuário consegue visualizar com muito mais facilidade o que foi gasto, se restou dinheiro e, em caso positivo, quanto sobrou, podendo então identificar onde é possível economizar nos meses seguintes.
 
 
