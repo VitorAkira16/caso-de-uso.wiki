@@ -7,14 +7,14 @@ sociação entre o Protótipo e o Diagrama de Domínio
 
 O protótipo desenvolvido representa visualmente as funcionalidades definidas no modelo de domínio, garantindo que cada tela corresponda às entidades e relacionamentos do sistema.
 
-1. Tela de Login → Entidade Usuário
+# 1. Tela de Login → Entidade Usuário
 
 <img width="903" height="1815" alt="image" src="https://github.com/user-attachments/assets/a74429c8-4538-4c95-b1a1-55c625b94684" />
 
 
 A tela inicial de login está diretamente associada à entidade Usuário, permitindo a autenticação por meio dos atributos email e senha. Essa tela representa o ponto de entrada do sistema, onde o usuário acessa suas informações financeiras.
 
-2. Tela Principal (Home) → Conta / Usuário / ResumoMensal
+# 2. Tela Principal (Home) → Conta / Usuário / ResumoMensal
 
 <img width="903" height="1815" alt="image" src="https://github.com/user-attachments/assets/c55476b5-f592-4fa9-ad82-53382dc1193b" />
 
@@ -25,7 +25,7 @@ Conta: exibe informações como saldo, agência, número e titular Usuário: ide
 
 Além disso, essa tela centraliza a navegação para as demais funcionalidades, como transações, cartões, limites e metas.
 
-3. Tela de Resumo Mensal → ResumoMensal / Transação
+# 3. Tela de Resumo Mensal → ResumoMensal / Transação
 
 <img width="903" height="1815" alt="image" src="https://github.com/user-attachments/assets/0ff78351-bae2-4a5b-90a7-644cd81e7cc1" />
 
@@ -36,7 +36,7 @@ total de receitas (entradas) total de despesas (saídas) saldo (resultado)
 
 Esses dados são consolidados a partir das Transações, conforme o relacionamento "consolida" presente no diagrama.
 
-4. Tela de Transações → Transação / Categoria / Conta
+# 4. Tela de Transações → Transação / Categoria / Conta
 
 <img width="903" height="1815" alt="image" src="https://github.com/user-attachments/assets/9ada695b-3d43-4d54-ad57-612965a8cb3c" />
 
@@ -50,7 +50,7 @@ Além disso, as transações:
 
 são vinculadas a uma Conta (registro financeiro) são classificadas por uma Categoria, conforme o relacionamento "classifica"
 
-5. Tela de Cartões → CartaoCredito / CartaoDebito / Conta / FaturaCartao
+# 5. Tela de Cartões → CartaoCredito / CartaoDebito / Conta / FaturaCartao
 
 <img width="903" height="1815" alt="image" src="https://github.com/user-attachments/assets/90f70c0c-f53b-476c-8066-8cd651de77bf" />
 
@@ -67,7 +67,7 @@ FaturaCartao, exibindo informações como valor da fatura, limite disponível e 
 
 As transações realizadas no crédito compõem a fatura, conforme o relacionamento "compõe".
 
-6. Controle de Limite de Gastos → LimiteGasto / Categoria
+# 6. Controle de Limite de Gastos → LimiteGasto / Categoria
 
 <img width="903" height="1815" alt="image" src="https://github.com/user-attachments/assets/8e0d300a-dbd0-430f-a4ef-94a990a38650" />
 
@@ -79,7 +79,7 @@ definir um valor limite estabelecer um período opcionalmente associar a uma Cat
 
 Essa relação corresponde ao vínculo "aplica-se a" no diagrama.
 
-7. Meta de Economia → MetaEconomia / Usuário
+# 7. Meta de Economia → MetaEconomia / Usuário
 
 <img width="903" height="1815" alt="image" src="https://github.com/user-attachments/assets/84354bcd-2d4c-4335-9679-b5f3b9717a5c" />
 
@@ -92,7 +92,7 @@ definir um valor objetivo acompanhar o progresso da economia
 
 Essa funcionalidade auxilia no planejamento financeiro do usuário.
 
-8. Integração Geral (Coerência com o Domínio)
+# 8. Integração Geral (Coerência com o Domínio)
 
 O protótipo reflete corretamente os principais relacionamentos do modelo de domínio:
 
