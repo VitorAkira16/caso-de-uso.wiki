@@ -96,8 +96,7 @@ Essa funcionalidade auxilia no planejamento financeiro do usuário.
 
 O protótipo reflete corretamente os principais relacionamentos do modelo de domínio:
 
-<img width="4200" height="7386" alt="image" src="https://github.com/user-attachments/assets/0ca7a92f-971a-4618-a6da-8c1044cf0744" />
-
+<img width="1500" height="1740" alt="image" src="https://github.com/user-attachments/assets/c67ef4ed-f149-47e2-afb3-8ec6d05e00ac" />
 
 O Usuário é titular de uma ou mais Contas A Conta registra Transações As Transações são classificadas por Categoria As transações de crédito compõem a FaturaCartao O ResumoMensal consolida todas as transações O usuário define Limites de Gasto e Metas de Economia
 
