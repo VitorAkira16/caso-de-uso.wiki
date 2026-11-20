@@ -46,3 +46,15 @@ Aplicação depende de Negócio
 Negócio depende de Persistência
 
 Nenhuma camada inferior conhece as camadas superiores nem depende delas. Isso facilita a manutenção, a troca de componentes e a evolução do sistema.
+
+## Padrões GRASP Aplicados
+
+A organização dos pacotes reflete diretamente os padrões GRASP descritos no TG4:
+
+| Padrão | Onde foi aplicado |
+|---|---|
+| Controller | Camada de Aplicação – cada controlador coordena um caso de uso |
+| Information Expert | Camada de Negócio – cada entidade gerencia seus próprios dados |
+| Low Coupling | Dependências apenas entre camadas adjacentes |
+| High Cohesion | Cada pacote possui uma única responsabilidade bem definida |
+| Creator | ControladorDespesa delega a criação da despesa à camada de Negócio |
